@@ -904,7 +904,7 @@ const concertData = {
   ],
 
   playlist: "https://open.spotify.com/playlist/36l1gcVDU0KxnIk9GaHZju?si=Pv52wYu1REiQDsG7sBoL6Q",
-  playlistTitle: "POND PHUWIN Rendezvous FANCON FULL SETLIST"
+  playlistTitle: "POND PHUWIN Space Soul-dyssey CONCERT FULL SETLIST"
 };
 
 function renderConcert() {
