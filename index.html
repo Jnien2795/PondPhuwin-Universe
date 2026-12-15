@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>PondPhuwin Universe</title>
+
+  <meta name="description" content="A bilingual fan universe dedicated to PondPhuwin and Permpoon.">
+  <meta name="theme-color" content="#0CC1E0">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="images/logo.png">
+
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <a href="#home" class="brand">
+      <img src="images/logo.png" alt="PondPhuwin Universe Logo" class="brand-logo">
+      <span>PondPhuwin Universe</span>
+    </a>
+
+    <button id="languageToggle" class="language-toggle" type="button">
+      中文
+    </button>
+  </header>
+
+  <!-- NAVIGATION -->
+  <nav class="main-nav">
+    <a href="#profile" data-en="Profile" data-zh="个人资料">Profile</a>
+    <a href="#schedule" data-en="Schedule" data-zh="行程表">Schedule</a>
+    <a href="#series" data-en="Series" data-zh="剧集">Series</a>
+    <a href="#fanmeeting" data-en="Fan Meeting" data-zh="粉丝见面会">Fan Meeting</a>
+    <a href="#fancon" data-en="Fancon" data-zh="Fancon">Fancon</a>
+    <a href="#concert" data-en="Concert" data-zh="演唱会">Concert</a>
+    <a href="#musicvideo" data-en="Music Video" data-zh="歌曲 MV">Music Video</a>
+  </nav>
+
+  <main>
+
+    <!-- HOME -->
+    <section id="home" class="hero">
+      <img src="images/pondphuwin.jpg" alt="PondPhuwin" class="hero-image">
+
+      <div class="hero-content">
+        <p class="hero-subtitle">WELCOME TO</p>
+        <h1>PondPhuwin Universe</h1>
+        <p data-en="A fan universe dedicated to Pond, Phuwin and Permpoon."
+           data-zh="一个献给 Pond、Phuwin 和 Permpoon 的粉丝宇宙。">
+          A fan universe dedicated to Pond, Phuwin and Permpoon.
+        </p>
+      </div>
+    </section>
+
+    <!-- PROFILE -->
+    <section id="profile" class="content-section">
+      <h2 data-en="Profile" data-zh="个人资料">Profile</h2>
+      <div id="profileContainer" class="profile-grid"></div>
+    </section>
+
+    <!-- SCHEDULE -->
+    <section id="schedule" class="content-section">
+      <h2 data-en="Schedule" data-zh="行程表">Schedule</h2>
+      <div id="calendarContainer"></div>
+      <div id="eventList"></div>
+    </section>
+
+    <!-- SERIES -->
+    <section id="series" class="content-section">
+      <h2 data-en="Series" data-zh="剧集">Series</h2>
+      <div id="seriesContainer" class="series-grid"></div>
+    </section>
+
+    <!-- FAN MEETING -->
+    <section id="fanmeeting" class="content-section">
+      <h2 data-en="Fan Meeting" data-zh="粉丝见面会">Fan Meeting</h2>
+      <div id="fanmeetingContainer"></div>
+    </section>
+
+    <!-- FANCON -->
+    <section id="fancon" class="content-section">
+      <h2>FANCON</h2>
+      <div id="fanconContainer"></div>
+    </section>
+
+    <!-- CONCERT -->
+    <section id="concert" class="content-section">
+      <h2>CONCERT</h2>
+      <div id="concertContainer"></div>
+    </section>
+
+    <!-- MUSIC VIDEO -->
+    <section id="musicvideo" class="content-section">
+      <h2 data-en="Official Music Videos" data-zh="官方歌曲 MV">
+        Official Music Videos
+      </h2>
+      <div id="musicvideoContainer" class="video-grid"></div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <p>PondPhuwin Universe</p>
+    <p>Made with love for Pond, Phuwin and Permpoon.</p>
+  </footer>
+
+</body>
+</html>
