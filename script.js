@@ -809,9 +809,13 @@ const fanMeetings = [
 function renderFanMeetings() {
   const container = $("#fanmeetingContainer");
 
-  const reversed = fanMeetings
-    .map((item, index) => ({ item, number: index + 1 }))
-    .reverse();
+const reversed = fanMeetings
+  .map((item, index) => ({ item, number: index + 1 }))
+  .sort((a, b) => {
+    const dateA = new Date(a.item[1].split(" & ")[0]);
+    const dateB = new Date(b.item[1].split(" & ")[0]);
+    return dateB - dateA;
+  });
 
   container.innerHTML = reversed.map(({ item, number }) => `
     <article class="fanmeeting-item">
