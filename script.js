@@ -326,6 +326,13 @@ const scheduleEvents = [
     who: ["jasper"]
   },
   {
+    dates: ["2026-12-20"],
+    title: "Shopee Otop City 2026",
+    time: "02.00 PM (Bangkok Time)",
+    place: "IMPACT Challenger Hall 1-3, IMPACT Muang Thong Thani",
+    who: ["permpoon"]
+  },
+  {
     dates: ["2026-12-19"],
     title: "Isuzu: 2.2 โบเทอร์โบ โชว์หยุดโลก",
     time: "03.00 PM",
