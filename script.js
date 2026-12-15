@@ -328,7 +328,7 @@ const scheduleEvents = [
   {
     dates: ["2026-12-20"],
     title: "Shopee Otop City 2026",
-    time: "02.00 PM (Bangkok Time)",
+    time: "02.00 PM",
     place: "IMPACT Challenger Hall 1-3, IMPACT Muang Thong Thani",
     who: ["permpoon"]
   },
