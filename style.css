@@ -619,3 +619,18 @@ button {
     flex-direction: column;
   }
 }
+
+.brand-mark {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 13px;
+  background: #0CC1E0;
+  color: #07131A;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  flex-shrink: 0;
+}
