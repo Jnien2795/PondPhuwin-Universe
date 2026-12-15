@@ -957,6 +957,7 @@ const musicVideos = [
   ["Love Scene", "pURfo4ey5y0"],
   ["Wish", "PWMQorLzFWc"],
   ["Please", "iakJ8ODp3a4"],
+  ["Yes Sir", "Xlc4NiN3ZKk"],
   ["TO YOU", "_ROx1Bj3T0Y"],
   ["All In", "vL1xSwP48IU"],
   ["A Minute", "YhJgHZs24qQ"],
